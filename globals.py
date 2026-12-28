@@ -182,4 +182,4 @@ Thought: Confirm creation details with the user and provide link/ID.
 Use this prompt as the instruction set the ReAct agent follows when interacting with the Confluence toolset.
 """
 AGENT_NAME = "Confluence_Agent"
-ENFORCE_HUMAN_CONFIRMATION = ['Confluence_CreatePage', 'Confluence_RenamePage', 'Confluence_UpdatePageContent']
+ENFORCE_HUMAN_CONFIRMATION = ['Confluence_CreatePage', 'Confluence_RenamePage', 'Confluence_UpdatePageContent', 'Confluence_UpdatePageTitle']
